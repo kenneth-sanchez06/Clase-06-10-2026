@@ -14,9 +14,9 @@ Práctica de desarrollo web en el lado del cliente con HTML5 y JavaScript vanill
 ```
 
 ## Ejecución
-Clona o descarga index.html y app.js en el mismo directorio.
-Abre el index.html directamente en el navegador mediante tu servidor local.
-Completa los campos de nombre y correo y envía el formulario para ver los registros agregados en la tabla.
+- Clona o descarga index.html y app.js en el mismo directorio.
+- Abre el index.html directamente en el navegador mediante tu servidor local.
+- Completa los campos de nombre y correo y envía el formulario para ver los registros agregados en la tabla.
 
 ## Autor
 Angel Kenneth Sánchez Sandoval
